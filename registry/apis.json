@@ -1,0 +1,41 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-07-08",
+  "apis": [
+    {
+      "route": "/api/genesis/voice/respond-stream",
+      "ownerSubsystem": "Mirror Voice",
+      "consumerSubsystems": [
+        "Mirror Genesis UI"
+      ],
+      "purpose": "Streams voice responses to the client.",
+      "status": "active-pending-review",
+      "authRequired": false,
+      "notes": "Must call Genesis and delegated subsystems; should not own RSS."
+    },
+    {
+      "route": "/api/genesis/voice/tts",
+      "ownerSubsystem": "Mirror Voice",
+      "consumerSubsystems": [
+        "Mirror Genesis UI"
+      ],
+      "purpose": "Text-to-speech delivery.",
+      "status": "active-pending-review",
+      "authRequired": false,
+      "notes": "Voice only."
+    },
+    {
+      "route": "/api/genesis/world/*",
+      "ownerSubsystem": "Mirror News Intel / Mirror Genesis boundary review",
+      "consumerSubsystems": [
+        "Mirror Genesis",
+        "Mirror Voice",
+        "Dashboard"
+      ],
+      "purpose": "World intelligence routes from Alpha 15.",
+      "status": "needs-realignment",
+      "authRequired": false,
+      "notes": "Review and route through Mirror News Intel."
+    }
+  ]
+}

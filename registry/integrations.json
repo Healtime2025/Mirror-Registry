@@ -1,0 +1,42 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-07-08",
+  "integrations": [
+    {
+      "name": "Mirror Genesis \u2194 Mirror News Intel",
+      "source": "Mirror Genesis",
+      "target": "Mirror News Intel",
+      "purpose": "Genesis requests current-event intelligence from Mirror News Intel instead of Voice or Genesis fetching feeds directly.",
+      "status": "planned-priority",
+      "riskLevel": "high",
+      "nextAction": "Define intelligence object contract and route Voice requests through Genesis to News Intel."
+    },
+    {
+      "name": "Mirror Genesis \u2194 Mirror Command",
+      "source": "Mirror Genesis",
+      "target": "Mirror Command",
+      "purpose": "Genesis delegates repository inspection and software architecture to Mirror Command.",
+      "status": "active-pending-review",
+      "riskLevel": "medium",
+      "nextAction": "Confirm safe-branch and PR-only governance."
+    },
+    {
+      "name": "Mirror Genesis \u2194 Google Calendar",
+      "source": "Mirror Genesis",
+      "target": "Google Calendar",
+      "purpose": "Read and create calendar events through the time system.",
+      "status": "active",
+      "riskLevel": "low",
+      "nextAction": "Confirm Mirror Calendar ownership."
+    },
+    {
+      "name": "Mirror Governance \u2194 All Future Repos",
+      "source": "Mirror Governance",
+      "target": "Future Mirror Repositories",
+      "purpose": "Every future repo must comply with Constitution and repository compliance policy.",
+      "status": "active",
+      "riskLevel": "low",
+      "nextAction": "Add governance block to every README."
+    }
+  ]
+}

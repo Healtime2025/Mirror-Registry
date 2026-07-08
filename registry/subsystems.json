@@ -1,0 +1,189 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-07-08",
+  "subsystems": [
+    {
+      "id": "mirror-governance",
+      "name": "Mirror Governance",
+      "role": "Architecture Law",
+      "responsibility": "Defines ecosystem constitution, standards, and governance policies.",
+      "owns": [
+        "Constitution",
+        "Policies",
+        "Standards",
+        "Compliance framework"
+      ],
+      "mustNotOwn": [
+        "Runtime orchestration",
+        "News ingestion",
+        "Voice"
+      ],
+      "primaryRepositories": [
+        "mirror-governance"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mirror-registry",
+      "name": "Mirror Registry",
+      "role": "Ecosystem Catalogue",
+      "responsibility": "Tracks repositories, subsystems, Alphas, Bricks, APIs, integrations, and compliance.",
+      "owns": [
+        "Repository catalogue",
+        "Subsystem catalogue",
+        "Compliance status"
+      ],
+      "mustNotOwn": [
+        "Constitution law",
+        "Runtime intelligence"
+      ],
+      "primaryRepositories": [
+        "mirror-registry"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mirror-genesis",
+      "name": "Mirror Genesis",
+      "role": "The Brain",
+      "responsibility": "Intent understanding, orchestration, delegation, reasoning coordination, and ecosystem intelligence flow.",
+      "owns": [
+        "Intent routing",
+        "Orchestration",
+        "Capability delegation"
+      ],
+      "mustNotOwn": [
+        "RSS ingestion",
+        "Repository inspection ownership",
+        "Speech engine ownership",
+        "Document editor ownership"
+      ],
+      "primaryRepositories": [
+        "mirror-genesis"
+      ],
+      "status": "active-flagship"
+    },
+    {
+      "id": "mirror-voice",
+      "name": "Mirror Voice",
+      "role": "The Mouth",
+      "responsibility": "Speech recognition, streaming conversation, TTS, and natural dialogue delivery.",
+      "owns": [
+        "Speech recognition",
+        "TTS",
+        "Streaming voice UI"
+      ],
+      "mustNotOwn": [
+        "News ingestion",
+        "RSS feeds",
+        "Strategic reasoning"
+      ],
+      "primaryRepositories": [
+        "mirror-genesis"
+      ],
+      "status": "active-needs-realignment"
+    },
+    {
+      "id": "mirror-news-intel",
+      "name": "Mirror News Intel",
+      "role": "The Intelligence Agency",
+      "responsibility": "Current-event intelligence ingestion, verification, ranking, summaries, and executive briefings.",
+      "owns": [
+        "RSS",
+        "News APIs",
+        "Dedupe",
+        "Credibility",
+        "Executive briefings",
+        "Analyst summaries",
+        "Risk scoring"
+      ],
+      "mustNotOwn": [
+        "Speech delivery",
+        "Generic chat",
+        "Repository inspection"
+      ],
+      "primaryRepositories": [
+        "mirror-news-intel"
+      ],
+      "status": "restore-priority"
+    },
+    {
+      "id": "mirror-command",
+      "name": "Mirror Command",
+      "role": "The Software Architect",
+      "responsibility": "Repository intelligence, architecture analysis, technical debt, GitHub workflows, and PR preparation.",
+      "owns": [
+        "Repository inspection",
+        "Architecture analysis",
+        "PR preparation"
+      ],
+      "mustNotOwn": [
+        "News intelligence",
+        "Voice UI",
+        "Calendar"
+      ],
+      "primaryRepositories": [
+        "mirror-command"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mirror-cortex",
+      "name": "Mirror Cortex",
+      "role": "Reasoning Engine",
+      "responsibility": "Multi-step reasoning, strategic thinking, and decision support.",
+      "owns": [
+        "Reasoning",
+        "Strategic analysis",
+        "Decision support"
+      ],
+      "mustNotOwn": [
+        "RSS ingestion",
+        "Speech recognition"
+      ],
+      "primaryRepositories": [
+        "mirror-genesis"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mirror-memory",
+      "name": "Mirror Memory",
+      "role": "Knowledge System",
+      "responsibility": "Long-term memory, knowledge graph, observations, learning, and retrieval.",
+      "owns": [
+        "Memory",
+        "Knowledge graph",
+        "Observations"
+      ],
+      "mustNotOwn": [
+        "File storage as files",
+        "News ingestion"
+      ],
+      "primaryRepositories": [
+        "mirror-genesis"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mirror-planner",
+      "name": "Mirror Planner",
+      "role": "Strategic Planner",
+      "responsibility": "Goals, VisionFlow, tasks, roadmaps, and turning intelligence into action.",
+      "owns": [
+        "Goals",
+        "Tasks",
+        "VisionFlow",
+        "Roadmaps"
+      ],
+      "mustNotOwn": [
+        "Raw news ingestion",
+        "Speech"
+      ],
+      "primaryRepositories": [
+        "mirror-genesis"
+      ],
+      "status": "active"
+    }
+  ]
+}

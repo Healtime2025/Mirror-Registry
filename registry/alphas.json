@@ -1,0 +1,74 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-07-08",
+  "alphas": [
+    {
+      "alpha": "Alpha 18",
+      "name": "System Reconciliation",
+      "status": "planned",
+      "purpose": "Audit all Mirror repositories, subsystems, APIs, apps, and integrations, then restore responsibility boundaries.",
+      "introducedCapabilities": [
+        "Governance alignment",
+        "Registry review",
+        "Gap analysis"
+      ],
+      "affectedRepositories": [
+        "mirror-genesis",
+        "mirror-news-intel",
+        "mirror-command",
+        "mirror-os",
+        "mirror-governance",
+        "mirror-registry"
+      ],
+      "governanceImpact": "High",
+      "notes": "First Alpha after the Constitution. No major feature work until responsibilities are clear."
+    },
+    {
+      "alpha": "Alpha 17",
+      "name": "Executive Briefing Voice Style",
+      "status": "completed-before-registry",
+      "purpose": "Make voice briefings sound executive and source-aware without overloading the spoken response.",
+      "introducedCapabilities": [
+        "Executive briefing style",
+        "Ask-for-sources command"
+      ],
+      "affectedRepositories": [
+        "mirror-genesis"
+      ],
+      "governanceImpact": "Medium",
+      "notes": "Must be rechecked so Voice does not own news intelligence."
+    },
+    {
+      "alpha": "Alpha 16",
+      "name": "Cortex / Memory Impact / Strategic Planner",
+      "status": "completed-before-registry",
+      "purpose": "Strengthen reasoning, memory impact, and planning routes.",
+      "introducedCapabilities": [
+        "Cortex Kernel",
+        "Memory Impact Graph",
+        "Strategic Planner"
+      ],
+      "affectedRepositories": [
+        "mirror-genesis"
+      ],
+      "governanceImpact": "Medium",
+      "notes": "Needs formal mapping in Alpha 18."
+    },
+    {
+      "alpha": "Alpha 15",
+      "name": "World Intelligence",
+      "status": "completed-before-registry",
+      "purpose": "Add world intelligence routes and news/category APIs.",
+      "introducedCapabilities": [
+        "World routes",
+        "News categories",
+        "Impact briefings"
+      ],
+      "affectedRepositories": [
+        "mirror-genesis"
+      ],
+      "governanceImpact": "High",
+      "notes": "Must be realigned with Mirror News Intel as the owner of news."
+    }
+  ]
+}
